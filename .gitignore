@@ -1,0 +1,62 @@
+# Virtual environments
+backend/venv/
+frontend/node_modules/
+
+# Database files
+backend/db.sqlite3
+*.db
+*.sqlite3
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Environment variables - never commit real .env
+backend/.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+.qodo/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Build outputs
+backend/static/
+frontend/dist/
+frontend/build/
+
+# Temporary / one-off scripts (not needed in repo)
+backend/check_users.py
+backend/create_users.py
+backend/create_sample_timetable.py
+backend/debug_login.py
+backend/reset_db.py
+backend/test_auth.py
+app.py
+create_sample_data.py
+fix_student.py
+manual_setup.py
+sync_db.py
+setup_clean.sh
+run.sh
+
+# Package archives
+*.tar.gz
+*.zip
